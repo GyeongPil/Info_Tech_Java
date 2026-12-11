@@ -1,0 +1,13 @@
+# Eclipse 워크스페이스 메타데이터 (기기마다 다름)
+.metadata/
+RemoteSystemsTempFiles/
+
+# 빌드 결과물
+bin/
+*.class
+
+# OS / 기타
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
