@@ -1,4 +1,4 @@
-package g_tryClass;
+package g_exceptionClass;
 
 import javax.swing.JOptionPane;
 
@@ -12,9 +12,7 @@ public class TryCatch_2 {
 			c = a / b;
 			JOptionPane.showMessageDialog(null, c);
 		} catch (Exception e) {
-			e.printStackTrace();//오류내용 보기
+			e.printStackTrace(); //오류내용보기
 		}
-
 	}
-
 }

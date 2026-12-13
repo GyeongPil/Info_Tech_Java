@@ -1,4 +1,4 @@
-package g_tryClass;
+package f_tryClass;
 
 import javax.swing.JOptionPane;
 

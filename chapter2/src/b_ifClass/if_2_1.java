@@ -2,7 +2,7 @@ package b_ifClass;
 
 import javax.swing.JOptionPane;
 
-public class if_2_2 {
+public class if_2_1 {
 
 	public static void main(String[] args) {
 		int num = Integer.parseInt(JOptionPane.showInputDialog("점수를 0~100점 사이로 입력하세요"));
