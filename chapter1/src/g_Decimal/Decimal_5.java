@@ -13,7 +13,7 @@ public class Decimal_5 {
 		DecimalFormat df = new DecimalFormat("0");
 		System.out.println(df.format(n)); // 출력값 : 123
 		
-		// ; 패턴 : 음수 양수 둘다 표시
+		// ; 패s턴 : 음수 양수 둘다 표시
 		df = new DecimalFormat("+0.0; -0.0");
 		System.out.println(df.format(n)); // 출력값 : +123.5
 		
