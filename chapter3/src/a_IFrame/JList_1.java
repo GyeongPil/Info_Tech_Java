@@ -15,7 +15,7 @@ public class JList_1 {
 		jf.setLocationRelativeTo(null);
 		String[] List = "배,딸기,사과,참외,키위".split(",");
 		
-		JList jl = new JList(List);
+		JList<String> jl = new JList<>(List);
 		jl.setSize(50, 100);
 		jl.setLocation(20, 20);
 		jl.setSelectionBackground(Color.yellow); //배경색

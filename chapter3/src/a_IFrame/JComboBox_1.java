@@ -13,7 +13,7 @@ public class JComboBox_1 {
 		jf.setLocationRelativeTo(null);
 		jf.setLayout(null);
 		
-		JComboBox jc = new JComboBox("월,화,수,목,금,토,일".split(","));
+		JComboBox<String> jc = new JComboBox<>("월,화,수,목,금,토,일".split(","));
 		jc.setBounds(30, 20, 120, 25);
 		jf.add(jc);
 		jf.setVisible(true);

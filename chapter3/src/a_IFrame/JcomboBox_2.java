@@ -14,7 +14,7 @@ public class JcomboBox_2 {
 		jf.setLocationRelativeTo(null);
 		jf.setLayout(null);
 		
-		JComboBox jc = new JComboBox();
+		JComboBox<String> jc = new JComboBox<>();
 		jc.setBounds(20, 40, 140, 25);
 		jf.add(jc);
 		
