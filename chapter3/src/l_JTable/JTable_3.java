@@ -23,19 +23,19 @@ public class JTable_3 {
             "유관순,여자,15".split(",")
         };
 
-        // Object를 사용하는 이유: 문자와 숫자 등 다양한 자료형 저장
-        DefaultTableModel dtm = new DefaultTableModel(null, cn);
-        JTable jta = new JTable(dtm);
+        
+//        DefaultTableModel dtm = new DefaultTableModel(null, cn);
+//        JTable jta = new JTable(dtm);
+//        JScrollPane jsp = new JScrollPane(jta);
 
+        // JTable 생성 (데이터와 열 제목을 함께 전달)
+        JTable jta = new JTable(data, cn);
+        
+        // JscrollPane에 JTable 추가
         JScrollPane jsp = new JScrollPane(jta);
-
+        
         jf.add(jsp);
-
-        // 데이터 여러 행 추가
-        for (int i = 0; i < data.length; i++) {
-            dtm.addRow(data[i]);
-        }
-
+//      dtm.addRwo(data); //jta에 넣으므로 없어도 됨
         jf.setVisible(true);
     }
 }

@@ -24,9 +24,9 @@ public class JTable_2 {
 		
 		JScrollPane jsp = new JScrollPane(jta);
 		
+		dtm.addRow(data);//5 데이터 추가
 		jf.add(jsp);
 		
-		dtm.addRow(data);//5 데이터 추가
 		jf.setVisible(true);
 	}
 

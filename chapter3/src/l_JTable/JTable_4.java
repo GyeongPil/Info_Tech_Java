@@ -1,7 +1,6 @@
 
 package l_JTable;
 
-import java.awt.Color;
 import javax.swing.JFrame;
 import javax.swing.JScrollPane;
 import javax.swing.JTable;
@@ -13,7 +12,7 @@ public class JTable_4 {
         JFrame jf = new JFrame();
         jf.setSize(600, 200);
         jf.setTitle("표작성");
-        jf.setDefaultCloseOperation(2);
+        jf.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         jf.setLocationRelativeTo(null);
 
         String cn[] = "이름,성별,나이".split(",");
@@ -24,26 +23,21 @@ public class JTable_4 {
             "유관순,여자,15".split(",")
         };
 
+        // 열 너비 설정
+        int columnWidths[] = {150, 150, 100};
+
         JTable jta = new JTable(data, cn);
         JScrollPane jsp = new JScrollPane(jta);
 
-        // 셀 가운데 정렬
-        DefaultTableCellRenderer cellRenderer = new DefaultTableCellRenderer();
-        cellRenderer.setHorizontalAlignment(0);
+        // 각 셀의 내용 가운데 정렬
+        DefaultTableCellRenderer cell = new DefaultTableCellRenderer();
+        cell.setHorizontalAlignment(0); // 가운데
 
-        // 열 너비 설정
-        int columnWidths[] = {100, 50, 50};
-
-        for (int i = 0; i < cn.length; i++) {
-            jta.getColumnModel().getColumn(i).setCellRenderer(cellRenderer);
+        // 모든 열에 가운데 정렬 및 너비 적용
+        for (int i = 0; i < jta.getColumnCount(); i++) {
+            jta.getColumnModel().getColumn(i).setCellRenderer(cell);
             jta.getColumnModel().getColumn(i).setPreferredWidth(columnWidths[i]);
         }
-
-        // 선택 배경색 설정
-        jta.setSelectionBackground(Color.YELLOW);
-
-        // 열 정렬 기능 추가
-        jta.setAutoCreateRowSorter(true);
 
         jf.add(jsp);
         jf.setVisible(true);
